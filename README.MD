@@ -145,7 +145,7 @@ Supported adapter styles include:
 |---|---|
 | Dev.to / Hacker News | Code-first, technical, benchmark-driven |
 | Reddit | Conversational, direct, community-native |
-| LinkedIn | Hook-driven, concise, professional |
+| LinkedIn | Source-specific, argument-led, concrete professional tension; avoid generic contrarian hooks and career-lesson templates |
 | Instagram / Facebook | Story-first and conversational |
 | Medium / Substack | Narrative, technical, case-study driven |
 | Academic | Formal, precise, evidence-oriented |
@@ -153,6 +153,11 @@ Supported adapter styles include:
 | Keynote / Speech | Spoken cadence and presentation cues |
 
 The adapters define tone, formatting, pacing, and common failure patterns rather than changing the underlying API contract.
+
+### Editorial quality guidance
+
+LinkedIn refinement favors a concrete source-supported observation, constraint, or engineering decision over generic contrarian hooks, launch clichés, and forced engagement prompts. See [Editorial Quality Guidance](docs/editorial-quality.md). The current deterministic engine returns advisory style metadata; it does not generate new arguments or verify claims.
+
 
 ---
 
