@@ -59,11 +59,18 @@ PLATFORM_PROFILES = {
         "min_sigma": 9.0
     },
     "linkedin": {
-        "title_transform": "contrarian_hook",
-        "sentence_pacing": "micro_spaced",
-        "intro_style": "hard_career_lesson",
-        "signposts": ["most teams get this wrong", "here's what moved the needle"],
-        "min_sigma": 8.5
+        "title_transform": "specific_source_observation",
+        "sentence_pacing": "natural_varied",
+        "intro_style": "concrete_professional_tension",
+        "signposts": [],
+        "min_sigma": 8.5,
+        "editorial_guidance": [
+            "Start from a concrete, source-supported observation, constraint, or engineering decision.",
+            "Explain the decision and its trade-off instead of listing product features.",
+            "Avoid generic contrast hooks, launch clichés, unearned authority, and forced engagement questions.",
+            "Use first-person experience only when the caller supplies approved evidence.",
+            "Preserve uncertainty, citations, technical terms, and implementation limitations."
+        ]
     },
     "dev_to": {
         "title_transform": "benchmark_result",
@@ -228,7 +235,15 @@ def humanize_content(text: str, platform: str = "medium") -> Dict[str, Any]:
         "platform": platform,
         "original_audit": audit_content(text),
         "humanized_text": final_text,
-        "post_humanization_audit": final_audit
+        "post_humanization_audit": final_audit,
+        "style_guidance": {
+            "profile": profile,
+            "note": (
+                "Guidance metadata only. This deterministic transformation currently performs "
+                "lexical cleanup; it does not generate a new argument, verify evidence, or "
+                "apply every profile field as a prose-generation instruction."
+            )
+        }
     }
 
 def build_ticl_exemplar(task_objective: str, ai_trial: str, human_gold: str) -> str:
