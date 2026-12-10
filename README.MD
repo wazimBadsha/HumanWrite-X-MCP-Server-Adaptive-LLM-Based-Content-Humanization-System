@@ -578,3 +578,11 @@ It's the feedback loop.
 Measure the draft. Identify repetitive structure. Rewrite the parts that actually need work. Measure again. Keep the meaning intact.
 
 That makes the system useful even when an AI detector changes its scoring model tomorrow.
+
+### Running local tests
+
+Run the standard-library LinkedIn profile and response-metadata checks with:
+
+```bash
+python -m unittest discover -s tests -v
+```
